@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:16213e&height=220&section=header&text=Custódio&fontSize=70&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Roblox%20Developer%20%7C%20Software%20Development%20%7C%20Python&descAlignY=55&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:16213e&height=220&section=header&text=Custódio&fontSize=70&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Software%20Developer%20%7C%20Python%20%7C%20OSINT&descAlignY=55&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8892B0&center=true&vCenter=true&width=650&lines=Building+systems+in+Roblox+Studio...;Learning+and+developing+with+Luau+%26+Python.;Exploring+Linux%2C+automation+%26+software.;Turning+ideas+into+projects." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8892B0&center=true&vCenter=true&width=650&lines=Building+software+with+Python...;Automating+tasks+on+Linux...;Investigating+with+open-source+intelligence.;Turning+ideas+into+projects." alt="Typing SVG"/>
 
 </div>
 
@@ -14,22 +14,18 @@
 
 ### 👋 About Me
 
-Hey, I'm **Custódio**, a developer from **São Paulo, Brazil 🇧🇷**, focused on Roblox game development, scripting, and software development.
+Hey, I'm **Custódio**, a software developer from **São Paulo, Brazil 🇧🇷**. I focus on building software and automation with **Python** and **Linux**, and I'm interested in **Open-Source Intelligence (OSINT)** and digital investigations.
 
-I work with **Roblox Studio and Luau**, developing game systems, gameplay mechanics, interfaces, and interactive experiences. I'm also exploring **Python, Linux, and automation**, constantly improving my programming skills through hands-on projects and independent study.
-
-I believe in learning by building, experimenting with new ideas, and turning concepts into functional projects.
+I believe in learning by building: experimenting with new ideas and turning concepts into working projects.
 
 **Core focus areas:**
 
-- 🎮 **Roblox Development** — creating gameplay systems and interactive experiences
-- 💻 **Luau** — scripting, game logic, mechanics, and system development
-- 🏗️ **Roblox Studio** — building environments and integrating game systems
 - 🐍 **Python** — scripting, automation, and small software projects
 - 🐧 **Linux** — command line, operating systems, and development environments
 - 🖥️ **Software Development** — programming fundamentals, problem-solving, and project building
-- 🎨 **UI Development** — designing and implementing game interfaces
-- ⚙️ **Automation** — creating scripts to simplify repetitive tasks
+- ⚙️ **Automation** — scripts that simplify repetitive tasks
+- 🔎 **OSINT** — open-source intelligence and digital investigations
+- 🛡️ **Cybersecurity** — exploring tools and approaches to security
 - 🔧 **Git & GitHub** — version control, repositories, and project documentation
 
 > *Build with purpose. Learn by doing. Improve every day.*
@@ -43,9 +39,9 @@ I believe in learning by building, experimenting with new ideas, and turning con
 
 📍 São Paulo, Brazil 🇧🇷
 
-🎮 Roblox Developer
+💻 Software Developer
 
-💻 Independent Developer
+🔎 OSINT Enthusiast
 
 </td>
 </tr>
@@ -57,8 +53,6 @@ I believe in learning by building, experimenting with new ideas, and turning con
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-plain.svg" height="45" alt="Luau / Lua" title="Luau / Lua"/>
-<img width="14"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="Python" title="Python"/>
 <img width="14"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="45" alt="Linux" title="Linux"/>
@@ -105,9 +99,9 @@ I believe in learning by building, experimenting with new ideas, and turning con
 
 <br>
 
-### 🔎 Other Interests
+### 🔎 OSINT & Investigation
 
-I'm also interested in **Open-Source Intelligence (OSINT)**, digital investigations, cybersecurity, and analyzing publicly available information. These interests complement my technical background and encourage me to explore new tools and approaches.
+I'm interested in **Open-Source Intelligence (OSINT)** and digital investigation, focusing on analyzing publicly available information. I use these interests to explore new tools, methods, and approaches that complement my software development work.
 
 <br>
 
