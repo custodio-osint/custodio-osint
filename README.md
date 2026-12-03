@@ -6,7 +6,7 @@
 
 ## About
 
-Software developer based in São Paulo, Brazil. I build software and automation with **Python** on **Linux**, and I am focused on **software development** and **cyber investigation**, using open-source intelligence (OSINT) methods to analyze publicly available information.
+Software development student based in São Paulo, Brazil. I build software and automation with **Python** on **Linux**, and I'm focused on **software development** and **cyber investigation**, using open-source intelligence (OSINT) methods to analyze publicly available information.
 
 I learn by building: I prefer small, well-documented projects that solve a concrete problem.
 
