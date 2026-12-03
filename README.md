@@ -30,7 +30,6 @@ Python · Linux · Git · GitHub · HTML · CSS · VS Code
 
 ## GitHub Stats
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=wvwh&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 <img height="165" src="https://streak-stats.demolab.com/?user=wvwh&theme=dark&hide_border=true&background=0d1117&ring=8892B0&fire=8892B0&currStreakLabel=8892B0" />
 
 ## Contact
