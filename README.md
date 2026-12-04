@@ -20,8 +20,8 @@ I learn by building: I prefer small, well-documented projects that solve a concr
 
 ## Featured Project
 
-<a href="https://github.com/wvwh/bopping">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=wvwh&repo=bopping&theme=github_dark&hide_border=true" alt="bopping"/>
+<a href="https://github.com/custodio-osint/bopping">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=custodio-osint&repo=bopping&theme=github_dark&hide_border=true" alt="bopping"/>
 </a>
 
 ## Stack
